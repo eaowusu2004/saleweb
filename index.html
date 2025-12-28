@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kadade-eshop | Online Shopping</title>
+    <meta name="description" content="One-stop shop for modern home, outdoor, and lifestyle products.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Free delivery? Make sure your address is for Accra!</p>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="/">Kadade-eshop</a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">All products</a></li>
+                    <li><a href="#">Hot sale</a></li>
+                    <li><a href="#">Next day delivery</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-tools">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search products">
+                </div>
+                <div class="icons">
+                    <a href="#" class="icon-link"><i class="fa-regular fa-user"></i></a>
+                    <a href="#" class="icon-link cart-icon-wrapper">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero / Featured Section -->
+        <section class="section hero-products">
+            <div class="container">
+                <h2 class="section-title">You May Also Like</h2>
+                <div class="product-grid" id="product-grid">
+                    <!-- Products will be injected here via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p class="copyright">© 2025 Kadade-eshop</p>
+            <ul class="footer-links">
+                <li><a href="#">CONTACT US</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Return Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Shipping</a></li>
+                <li><a href="#">INTELLECTUAL PROPERTY RIGHTS</a></li>
+            </ul>
+        </div>
+        <div class="back-to-top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </div>
+    </footer>
+
+    <!-- Quick Shop Modal -->
+    <div id="quick-shop-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modal-img" src="" alt="Product">
+                </div>
+                <div class="modal-details">
+                    <h2 id="modal-title">Product Title</h2>
+                    <div class="price-block">
+                        <span id="modal-price" class="current-price"></span>
+                        <span id="modal-old-price" class="old-price"></span>
+                        <span id="modal-discount" class="discount-badge"></span>
+                    </div>
+                    <div class="variant-selector">
+                        <label>Style:</label>
+                        <select>
+                            <option>Default</option>
+                        </select>
+                    </div>
+                    <div class="quantity-selector">
+                        <button class="qty-btn">-</button>
+                        <input type="number" value="1" id="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-outline" id="add-to-cart-btn">Add to cart</button>
+                        <button class="btn btn-primary" id="buy-now-btn">Buy it now</button>
+                    </div>
+                    <a href="#" class="view-details-link">View full details <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
