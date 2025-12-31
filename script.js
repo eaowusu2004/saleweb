@@ -5,7 +5,7 @@ const products = [
         price: 450.00,
         oldPrice: 800.00,
         discount: 44,
-        image: "https://images.unsplash.com/photo-1629896898835-2313337a7b8e?q=80&w=600&auto=format&fit=crop", 
+        image: "images/WhatsApp Image 2025-12-30 at 07.40.30.jpeg",
         badge: "Save 44%"
     },
     {
@@ -14,7 +14,7 @@ const products = [
         price: 1400.00,
         oldPrice: 2200.00,
         discount: 36,
-        image: "https://plus.unsplash.com/premium_photo-1664303228186-a61e7dc91597?q=80&w=600&auto=format&fit=crop", 
+        image: "images/WhatsApp Image 2025-12-30 at 07.40.32.jpeg",
         badge: "Save 36%"
     },
     {
@@ -23,7 +23,7 @@ const products = [
         price: 520.00,
         oldPrice: 780.00,
         discount: 33,
-        image: "https://images.unsplash.com/photo-1584100936595-c0654b55a2e6?q=80&w=600&auto=format&fit=crop", 
+        image: "images/WhatsApp Image 2025-12-30 at 07.40.40.jpeg",
         badge: "Save 33%"
     },
     {
@@ -32,7 +32,7 @@ const products = [
         price: 800.00,
         oldPrice: 1800.00,
         discount: 55,
-        image: "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=600&auto=format&fit=crop", 
+        image: "images/WhatsApp Image 2025-12-30 at 07.40.41.jpeg",
         badge: "Save 55%"
     },
     {
@@ -41,7 +41,7 @@ const products = [
         price: 500.00,
         oldPrice: 1000.00,
         discount: 50,
-        image: "https://images.unsplash.com/photo-1608669614457-37b51e0655c6?q=80&w=600&auto=format&fit=crop",
+        image: "images/WhatsApp Image 2025-12-30 at 07.40.42.jpeg",
         badge: "Save 50%"
     },
     {
@@ -50,7 +50,7 @@ const products = [
         price: 1500.00,
         oldPrice: 3000.00,
         discount: 50,
-        image: "https://images.unsplash.com/photo-1626162925527-2c918a53605c?q=80&w=600&auto=format&fit=crop", 
+        image: "images/WhatsApp Image 2025-12-30 at 07.40.43.jpeg",
         badge: "Save 50%"
     }
 ];
@@ -121,7 +121,7 @@ addToCartBtn.addEventListener('click', () => {
     const qty = parseInt(document.getElementById('qty-input').value) || 1;
     cartCount += qty;
     cartCountElement.innerText = cartCount;
-    
+
     // Optional feedback
     addToCartBtn.innerText = "Added!";
     setTimeout(() => addToCartBtn.innerText = "Add to cart", 1500);
